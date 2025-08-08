@@ -1,0 +1,117 @@
+@import "./reset.css";
+
+body {
+  background-color: #dce6d1;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#phone {
+  background-color: black;
+  width: 420px;
+  height: 95%;
+  border-radius: 50px;
+  padding: 50px 20px;
+  box-sizing: border-box;
+}
+
+.header {
+  overflow: scroll;
+  color: white;
+  .header-list {
+    display: flex;
+    gap: 10px;
+    justify-content: end;
+    width: max-content;
+    .header-item {
+      padding: 10px;
+      border: 1px solid white;
+      border-radius: 50px;
+    }
+    .inverted-item {
+      background-color: white;
+      color: black;
+    }
+  }
+}
+
+.card-list {
+  margin-top: 15px;
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+
+  .card {
+    border-radius: 10px;
+    background-color: white;
+    box-sizing: border-box;
+    color: black;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    .card-title {
+      font-size: 28px;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+
+      .free {
+        background-color: #ffdc2b;
+      }
+
+      .has-price {
+        background-color: #e7b1fd;
+      }
+
+      .card-length {
+        background-color: white;
+      }
+
+      & > * {
+        padding: 5px 7px;
+        border: 1px solid black;
+        border-radius: 50px;
+      }
+    }
+
+    &:nth-child(1) {
+      background-color: #292d32;
+      border: 1px solid white;
+      .card-title {
+        color: white;
+      }
+    }
+
+    &:nth-child(2) {
+      background-color: #f5f4ee;
+    }
+
+    &:nth-child(3) {
+      background-color: #f8fcb5;
+    }
+
+    &:nth-child(4) {
+      background-color: #b19ff6;
+    }
+
+    &:nth-child(5) {
+      background-color: #fed3d3;
+    }
+
+    &:nth-child(6) {
+      background-color: #d0fedf;
+    }
+
+    &:nth-child(3n) {
+      grid-column: span 2;
+    }
+  }
+}
